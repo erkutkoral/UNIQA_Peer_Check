@@ -4,7 +4,7 @@ A small AI-assisted pipeline and a Power BI dashboard. It reads the annual repor
 
 ---
 
-## In one minute (for everyone)
+## Brief
 
 - **Question:** How strongly do UNIQA, VIG and their peers talk about NatCat, interest rates, inflation, capital markets and regulation, and do they put numbers on it?
 - **Input:** English group annual reports for FY2024 and FY2025 (21 PDFs, about 4.5 million words).
@@ -127,42 +127,9 @@ The first outputs were useful, but too generous. These are the decisions we made
 - The file is saved as `statements_review.csv` in the same folder; then run `python uniqa_pipeline_v2.py matrix`.
 - **Agreement = Approved ÷ reviewed.** The target is **≥ 80%**, and the dashboard shows "Pending review" until the file exists.
 
-## Run it yourself
-
-```bash
-pip install pymupdf openai azure-identity azure-storage-blob python-dotenv
-az login
-python uniqa_pipeline_v2.py status          # what exists already
-python uniqa_pipeline_v2.py parse           # PDF -> text
-python uniqa_pipeline_v2.py synonyms        # AI keyword suggestions
-python drop_keywords.py                     # switch off the 19 rejected synonyms
-python uniqa_pipeline_v2.py count --workers 16
-python uniqa_pipeline_v2.py tag --workers 16
-python uniqa_pipeline_v2.py matrix          # after the human review
-```
-
-- **Test first** with two companies: `--only uniqa,vig`. Results then get a `_test` suffix and don't overwrite anything.
-- **Settings** live in `.env`: `AZURE_STORAGE_ACCOUNT`, `AZURE_OPENAI_ENDPOINT`, `AZURE_OPENAI_API_KEY`, `AZURE_OPENAI_DEPLOYMENT`, `RAW_CONTAINER`, `TEXT_CONTAINER`, `OUTPUT_CONTAINER`.
-- **Never commit `.env`**, the PDFs or the `.cache_v2/` folder (they're all listed in `.gitignore`).
-
-## Output files (`output-v2/<year>/`)
-
-- `documents.csv`: pages, words and warnings per report.
-- `keyword_matches.csv`: every hit with page, snippet and AI verdict.
-- `keyword_counts.csv`, `category_counts.csv`: validated counts and mentions per 10,000 words.
-- `statements_ai.csv`: AI-coded statements (topic, level, direction, impact, key figure, response, page).
-- `peer_topic_matrix.csv`, `dashboard_kpis.csv`: heatmap cells and KPI values.
-- `keywords/keywords_final.csv`: the final keyword list with source and approval.
-
 ## Limitations
 
 - The AI can still misjudge context, which is why there's a human review sample and an agreement KPI.
 - Tagging uses the best 12 passages per company and topic, so it shows how strongly a company talks about a topic, not every single sentence.
 - Only English reports are covered, and report length and structure differ between companies. Counts are therefore shown per 10,000 words.
 - FY2024 has 10 companies, because Helvetia Baloise is excluded.
-
-## Team
-
-- **Data & parsing:** collected the reports and built the first parser and validation agent.
-- **Review:** human check of the AI tags (the agreement KPI).
-- **AI pipeline & dashboard:** Azure setup, the v2 pipeline, tagging and Power BI.
