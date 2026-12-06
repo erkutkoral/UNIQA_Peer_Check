@@ -4,7 +4,7 @@ A small AI-assisted pipeline and a Power BI dashboard. It reads the annual repor
 
 ---
 
-## In one minute (for everyone)
+## Brief
 
 - **Question:** How strongly do UNIQA, VIG and their peers talk about NatCat, interest rates, inflation, capital markets and regulation, and do they put numbers on it?
 - **Input:** English group annual reports for FY2024 and FY2025 (21 PDFs, about 4.5 million words).
