@@ -1,0 +1,120 @@
+﻿category,keyword,term_source,company,approved,corpus_hits,note
+NATCAT,Natural catastrophes,taxonomy,,yes,,from keyword docx
+NATCAT,NatCat,taxonomy,,yes,,from keyword docx
+NATCAT,Nat Cat,taxonomy,,yes,,from keyword docx
+NATCAT,Natural disasters,taxonomy,,yes,,from keyword docx
+NATCAT,Natural perils,taxonomy,,yes,,from keyword docx
+NATCAT,Extreme weather events,taxonomy,,yes,,from keyword docx
+NATCAT,Weather-related losses,taxonomy,,yes,,from keyword docx
+NATCAT,Weather-related damage,taxonomy,,yes,,from keyword docx
+NATCAT,Catastrophe claims,taxonomy,,yes,,from keyword docx
+NATCAT,Floods,taxonomy,,yes,,from keyword docx
+NATCAT,Storms,taxonomy,,yes,,from keyword docx
+NATCAT,Wildfires,taxonomy,,yes,,from keyword docx
+NATCAT,Earthquakes,taxonomy,,yes,,from keyword docx
+NATCAT,Secondary perils,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Interest rates,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Interest rate risk,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Policy rates,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Monetary policy,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Rate cuts,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Rate hikes,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Monetary easing,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Monetary tightening,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Bond yields,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Yield curve,taxonomy,,yes,,from keyword docx
+INTEREST RATES,Reinvestment yields,taxonomy,,yes,,from keyword docx
+INFLATION,Inflation,taxonomy,,yes,,from keyword docx
+INFLATION,Inflationary pressures,taxonomy,,yes,,from keyword docx
+INFLATION,Claims inflation,taxonomy,,yes,,from keyword docx
+INFLATION,Claims cost inflation,taxonomy,,yes,,from keyword docx
+INFLATION,Social inflation,taxonomy,,yes,,from keyword docx
+INFLATION,Medical cost inflation,taxonomy,,yes,,from keyword docx
+INFLATION,Wage inflation,taxonomy,,yes,,from keyword docx
+INFLATION,Hyperinflation,taxonomy,,yes,,from keyword docx
+INFLATION,Rising repair costs,taxonomy,,yes,,from keyword docx
+INFLATION,Cost pressures,taxonomy,,yes,,from keyword docx
+CAPITAL MARKETS,Capital markets,taxonomy,,yes,,from keyword docx
+CAPITAL MARKETS,Financial markets,taxonomy,,yes,,from keyword docx
+CAPITAL MARKETS,Market volatility,taxonomy,,yes,,from keyword docx
+CAPITAL MARKETS,Equity markets,taxonomy,,yes,,from keyword docx
+CAPITAL MARKETS,Bond markets,taxonomy,,yes,,from keyword docx
+CAPITAL MARKETS,Credit spreads,taxonomy,,yes,,from keyword docx
+CAPITAL MARKETS,Currency fluctuations,taxonomy,,yes,,from keyword docx
+CAPITAL MARKETS,FX volatility,taxonomy,,yes,,from keyword docx
+CAPITAL MARKETS,Asset valuations,taxonomy,,yes,,from keyword docx
+REGULATION,Regulatory changes,taxonomy,,yes,,from keyword docx
+REGULATION,Regulatory requirements,taxonomy,,yes,,from keyword docx
+REGULATION,Supervisory requirements,taxonomy,,yes,,from keyword docx
+REGULATION,Solvency II,taxonomy,,yes,,from keyword docx
+REGULATION,IRRD,taxonomy,,yes,,from keyword docx
+REGULATION,DORA,taxonomy,,yes,,from keyword docx
+REGULATION,CSRD,taxonomy,,yes,,from keyword docx
+REGULATION,Retail Investment Strategy,taxonomy,,yes,,from keyword docx
+REGULATION,EU AI Act,taxonomy,,yes,,from keyword docx
+NATCAT,Large loss burden,company_specific,talanx,yes,,only counted for Talanx
+NATCAT,Large loss budget,company_specific,talanx,yes,,only counted for Talanx
+INTEREST RATES,WIBOR,company_specific,pzu,yes,,only counted for PZU
+REGULATION,Dutch pension reform,company_specific,nn,yes,,only counted for NN Group
+REGULATION,Pension transition,company_specific,nn,yes,,only counted for NN Group
+CAPITAL MARKETS,investment result,ai_synonym,,no,432,"dropped: insurer's own result line, not market environment"
+CAPITAL MARKETS,net capital gains,ai_synonym,,no,51,dropped: accounting result line
+CAPITAL MARKETS,interest rate curves,ai_synonym,,no,31,dropped: belongs to INTEREST RATES (yield curve already covers it)
+CAPITAL MARKETS,credit markets,ai_synonym,,yes,16,Specific to bond/credit side of capital markets and used when discussing credit
+CAPITAL MARKETS,hedging programmes,ai_synonym,,no,7,"dropped: company action, not market environment"
+CAPITAL MARKETS,investment markets,ai_synonym,,yes,6,Alternative phrasing for capital/financial markets used when discussing investme
+CAPITAL MARKETS,market spreads,ai_synonym,,yes,6,Broad term covering credit spreads and other yield differentials referenced in s
+CAPITAL MARKETS,asset‑liability management,ai_synonym,,no,5,dropped: internal process
+CAPITAL MARKETS,financial market performance,ai_synonym,,yes,4,"Phrase commonly used in reports to refer to how capital markets (equities, bonds"
+CAPITAL MARKETS,asset markets,ai_synonym,,yes,4,"Used as a general label for equities, bonds and other investable markets affecti"
+CAPITAL MARKETS,market risk exposures,ai_synonym,,no,4,dropped: generic risk-management wording
+CAPITAL MARKETS,foreign exchange markets,ai_synonym,,yes,3,Full form of FX/FX volatility used in foreign currency exposure and hedging cont
+CAPITAL MARKETS,fixed income markets,ai_synonym,,yes,2,Common insurer wording for bond markets and reinvestment/interest rate considera
+CAPITAL MARKETS,reinvestment rates,ai_synonym,,no,2,dropped: belongs to INTEREST RATES (reinvestment yields already covers it)
+CAPITAL MARKETS,credit spread widening,ai_synonym,,yes,2,Specific phenomenon insurers model (widening of spreads mentioned in examples).
+INFLATION,Consumer price index,ai_synonym,,yes,24,Full name of CPI often referenced when discussing inflation assumptions and inde
+INFLATION,Price inflation,ai_synonym,,yes,16,Common alternative phrasing observed in reports referring to general increases i
+INFLATION,Inflation assumption,ai_synonym,,yes,16,Used in economic assumptions sections to describe the inflation rates used in mo
+INFLATION,Inflation differential,ai_synonym,,yes,10,Appears in example passages describing cross-country inflation comparisons used
+INFLATION,Price pressures,ai_synonym,,yes,9,"Common phrase in narratives linking policy, supply-chain or geopolitical events"
+INFLATION,Core inflation,ai_synonym,,yes,7,Macro term insurers reference to distinguish underlying inflation trends excludi
+INFLATION,Inflation-linked increases,ai_synonym,,yes,2,Used for pension or contract payments that are adjusted in line with inflation.
+INTEREST RATES,Discount rates,ai_synonym,,no,512,dropped: IFRS 17 / pension accounting
+INTEREST RATES,Risk-free rates,ai_synonym,,no,58,dropped: EIOPA/IFRS 17 discount curve methodology
+INTEREST RATES,Illiquidity premium,ai_synonym,,no,57,dropped: IFRS 17 technical parameter
+INTEREST RATES,Swap rates,ai_synonym,,yes,34,Example passage mentions swap rates as a basis for risk-free curves and interest
+INTEREST RATES,Market interest rates,ai_synonym,,yes,32,"Used as inputs for risk‑free rates, discounting and valuation across excerpts."
+INTEREST RATES,Forward rates,ai_synonym,,no,29,dropped: valuation methodology
+INTEREST RATES,Interest margin,ai_synonym,,no,27,dropped: banking (net interest margin)
+INTEREST RATES,Interest rate sensitivities,ai_synonym,,yes,26,Solvency II‑ratio sensitivities and interest rate sensitivity analysis are discu
+INTEREST RATES,Discounting effect,ai_synonym,,no,23,dropped: IFRS 17 accounting
+INTEREST RATES,Swap curve,ai_synonym,,yes,19,Related to swap rates and yield curve construction; commonly used term in report
+INTEREST RATES,Government bond yields,ai_synonym,,yes,11,Passages reference yields of sovereign securities/govt bonds as interest rate in
+NATCAT,hail,ai_synonym,,yes,102,Specific peril explicitly mentioned in multiple excerpts.
+NATCAT,drought,ai_synonym,,yes,68,"Mentioned as an extreme weather/peril (e.g., heat/droughts) in example texts."
+NATCAT,windstorm,ai_synonym,,yes,44,"Specific peril frequently cited alongside floods, hail and earthquakes in exampl"
+NATCAT,heatwave,ai_synonym,,yes,20,Used as a physical risk and extreme weather event affecting claims and exposures
+NATCAT,insured losses,ai_synonym,,yes,15,Phrase insurers use when quantifying natural catastrophe impact on portfolios (a
+NATCAT,physical hazard,ai_synonym,,yes,13,Used in climate risk sections to denote physical impacts like natural catastroph
+NATCAT,storm surge,ai_synonym,,yes,5,Specific flood-related phenomenon insurers reference in coastal flood risk discu
+NATCAT,1-in-200 year event,ai_synonym,,no,4,"dropped: Solvency II calibration of any risk, not natural catastrophes"
+NATCAT,cat losses,ai_synonym,,yes,3,Shortened form used in insurance to refer to catastrophe losses (appears in cont
+NATCAT,cat events,ai_synonym,,yes,3,Common industry phrase for catastrophic events (matches 'catastrophic events').
+NATCAT,flash floods,ai_synonym,,yes,3,"Explicitly mentioned in passages (e.g., 'torrential rains and flash floods')."
+NATCAT,catastrophe modelling,ai_synonym,,yes,2,Phrase insurers use when discussing scenario analysis and loss estimation for na
+NATCAT,coastal flooding,ai_synonym,,yes,2,Specific flood type referenced in scenarios discussing coastal impacts.
+REGULATION,regulatory framework,ai_synonym,,yes,103,"Common phrase insurers use when discussing laws and rules such as Solvency II, C"
+REGULATION,regulatory capital,ai_synonym,,no,90,"dropped: capital/solvency figures, not regulatory change"
+REGULATION,regulatory compliance,ai_synonym,,no,77,dropped: compliance-function boilerplate
+REGULATION,regulatory developments,ai_synonym,,yes,56,"Generic phrase frequently used in reports to capture evolving laws (e.g., 'monit"
+REGULATION,reporting obligations,ai_synonym,,no,51,dropped: generic boilerplate
+REGULATION,insurance supervision,ai_synonym,,yes,41,"Used in passages about supervisory law and national supervision (e.g., 'supervis"
+REGULATION,regulatory reporting,ai_synonym,,no,32,dropped: reporting process
+REGULATION,regulatory landscape,ai_synonym,,yes,11,"Used to summarise the set of applicable laws (e.g., references to EU-level acts"
+REGULATION,insurance recovery and resolution,ai_synonym,,yes,10,Named regime referenced in examples (Insurance Recovery and Resolution).
+REGULATION,prudential regulation,ai_synonym,,yes,7,"Appears conceptually in discussions of prudential/regulatory changes (e.g., 'pru"
+REGULATION,sectoral requirements,ai_synonym,,no,6,dropped: unclear meaning
+REGULATION,regulatory burden,ai_synonym,,yes,5,"Phrase insurers use when referring to cost/pressure from new rules (e.g., 'incre"
+REGULATION,supervisory review,ai_synonym,,yes,4,"Covers supervisory oversight processes mentioned in reports (e.g., 'supervisory"
+REGULATION,regulatory oversight,ai_synonym,,yes,4,Describes oversight by EIOPA/national supervisors seen in examples.
+REGULATION,prudential supervision,ai_synonym,,yes,2,Phrase combining prudential and supervisory aspects used in insurer discussions.
